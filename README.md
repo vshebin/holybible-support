@@ -4,7 +4,7 @@ holybible-support
 # Holy Bible — Visual KJV
 
 ## Support
-Questions, problems, or feedback? Email: your-email@example.com
+Questions, problems, or feedback? Email: vshebin@gmail.com
 I reply within a few days.
 
 ## Privacy Policy
